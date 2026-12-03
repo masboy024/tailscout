@@ -1,0 +1,9 @@
+{
+  "price_move_pct": 10,
+  "liquidity_drop_pct": 25,
+  "tokens": [
+    {"label": "BONK", "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"},
+    {"label": "JUP", "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"},
+    {"label": "wSOL", "mint": "So11111111111111111111111111111111111111112"}
+  ]
+}
